@@ -1,0 +1,52 @@
+/* 背景设置：星露谷风格夜空山景 */
+body {
+    font-family: "Microsoft YaHei", sans-serif;
+    background: url("https://images3.alphacoders.com/126/1269904.png") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 背景加暗层，使文字更清晰 */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 30, 0.5);
+    z-index: -1;
+}
+
+/* 主容器 */
+.container {
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    width: 320px;
+    text-align: center;
+}
+
+/* 输入框 */
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* 查询结果 */
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* 标题样式 */
+h1 {
+    color: #2c3e50;
+    font-weight: 600;
+}
